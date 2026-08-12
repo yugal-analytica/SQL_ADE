@@ -1,0 +1,501 @@
+student_id,full_name,email,district,grade,subscription_plan,status,registration_date,last_login_date,total_sessions,total_watch_time_mins,avg_score,assignments_submitted,assignments_total,referral_source
+1,Farhan Patil,farhan.patil1@student.edu,Bangalore,Grade 7,Free,Active,2022-10-09,2023-02-11,216,260,32.09,55,150,Social Media
+2,Rohan Trivedi,rohan.trivedi2@student.edu,Bangalore,Grade 11,Enterprise,Inactive,2022-01-28,2022-11-11,229,4827,49.47,1,150,Social Media
+3,Pooja Mishra,pooja.mishra3@student.edu,Bangalore,Grade 12,Premium,Active,2022-10-12,2022-12-30,47,3112,36.77,88,150,Word of Mouth
+4,Priya Sharma,priya.sharma4@student.edu,Pune,Grade 9,Free,Dropped,2023-04-16,2024-01-15,185,4729,43.46,17,150,Organic
+5,Meera Joshi,meera.joshi5@student.edu,Ranchi,Grade 6,Enterprise,Dropped,2022-03-23,2022-07-20,232,2988,41.39,90,150,Social Media
+6,Rahul Verma,rahul.verma6@student.edu,Mumbai,Grade 10,Basic,Inactive,2023-09-16,2024-08-06,236,3108,48.9,142,150,Social Media
+7,Uday Sharma,uday.sharma7@student.edu,Patna,Grade 8,Enterprise,Dropped,2022-08-23,2022-09-08,33,1728,93.92,145,150,School Referral
+8,Lokesh Chopra,lokesh.chopra8@student.edu,Jaipur,Grade 7,Premium,Inactive,2023-02-10,2024-01-05,126,4598,67.73,149,150,Advertisement
+9,Ritu Gupta,ritu.gupta9@student.edu,Lucknow,Grade 9,Free,Active,2022-08-13,2022-10-22,56,1252,73.92,108,150,Word of Mouth
+10,Bhavya Iyer,bhavya.iyer10@student.edu,Jaipur,Grade 10,Premium,Active,2023-01-26,2023-11-27,58,4398,82.56,87,150,Organic
+11,Sneha Patel,sneha.patel11@student.edu,Hyderabad,Grade 11,Premium,Inactive,2022-06-11,2023-01-29,259,871,90.94,76,150,Word of Mouth
+12,Kavya Kumar,kavya.kumar12@student.edu,Lucknow,Grade 12,Free,Dropped,2023-01-18,2023-04-10,250,159,37.83,92,150,School Referral
+13,Neeraj Sharma,neeraj.sharma13@student.edu,Pune,Grade 6,Enterprise,Active,2022-09-04,2023-06-21,272,1030,38.99,121,150,Word of Mouth
+14,Ishaan Nair,ishaan.nair14@student.edu,Kolkata,Grade 7,Basic,Dropped,2023-06-25,2024-04-30,204,3059,60.67,132,150,Advertisement
+15,Farhan Rao,farhan.rao15@student.edu,Delhi,Grade 6,Basic,Inactive,2022-08-19,2022-09-20,3,581,79.55,15,150,Social Media
+16,Bhavya Sharma,bhavya.sharma16@student.edu,Lucknow,Grade 7,Premium,Completed,2022-12-05,2023-01-10,109,4417,39.26,146,150,Word of Mouth
+17,Amit Rao,amit.rao17@student.edu,Bangalore,Grade 6,Free,Completed,2023-04-30,2023-11-24,181,3469,58.78,13,150,Organic
+18,Ananya Iyer,ananya.iyer18@student.edu,Bangalore,Grade 7,Basic,Completed,2022-12-14,2023-02-07,71,3456,42.84,118,150,Social Media
+19,Bhavya Das,bhavya.das19@student.edu,Hyderabad,Grade 11,Free,Active,2023-07-18,2023-09-06,121,1362,58.45,123,150,Social Media
+20,Ritu Sharma,ritu.sharma20@student.edu,Hyderabad,Grade 9,Premium,Completed,2022-06-18,2022-12-29,146,3465,78.76,142,150,Advertisement
+21,Harini Mehta,harini.mehta21@student.edu,Hyderabad,Grade 10,Free,Dropped,2022-10-31,2023-02-19,29,410,70.89,128,150,Word of Mouth
+22,Ishaan Sharma,ishaan.sharma22@student.edu,Ranchi,Grade 7,Free,Active,2023-06-05,2023-07-16,120,3307,38.39,145,150,Social Media
+23,Arjun Trivedi,arjun.trivedi23@student.edu,Nagpur,Grade 10,Premium,Dropped,2022-03-25,2022-10-25,104,2573,46.71,101,150,Social Media
+24,Tanvi Das,tanvi.das24@student.edu,Hyderabad,Grade 9,Free,Active,2022-11-20,2022-12-27,275,1746,65.41,33,150,School Referral
+25,Bhavya Rao,bhavya.rao25@student.edu,Mumbai,Grade 9,Premium,Active,2023-01-14,2023-06-08,283,2452,95.22,26,150,Social Media
+26,Priya Singh,priya.singh26@student.edu,Mumbai,Grade 8,Premium,Inactive,2022-04-20,2023-01-28,175,1667,78.12,67,150,Word of Mouth
+27,Shruti Nair,shruti.nair27@student.edu,Nagpur,Grade 9,Premium,Active,2022-02-22,2022-04-10,1,2732,83.98,67,150,Social Media
+28,Kunal Pillai,kunal.pillai28@student.edu,Lucknow,Grade 6,Free,Active,2023-12-24,2024-07-29,76,4469,32.52,94,150,Word of Mouth
+29,Harini Patel,harini.patel29@student.edu,Chennai,Grade 8,Free,Dropped,2022-05-11,2022-06-01,107,2044,76.69,90,150,Word of Mouth
+30,Siddharth Trivedi,siddharth.trivedi30@student.edu,Ranchi,Grade 7,Basic,Completed,2022-06-08,2022-10-07,12,1469,81.56,85,150,Advertisement
+31,Neeraj Nair,neeraj.nair31@student.edu,Pune,Grade 9,Free,Completed,2022-06-13,2023-06-07,113,1634,87.16,117,150,School Referral
+32,Tanvi Rao,tanvi.rao32@student.edu,Nagpur,Grade 7,Enterprise,Dropped,2022-08-17,2022-08-29,142,568,97.68,71,150,School Referral
+33,Rohan Iyer,rohan.iyer33@student.edu,Delhi,Grade 6,Free,Dropped,2023-11-27,2024-08-27,91,4756,97.38,67,150,Organic
+34,Deepa Trivedi,deepa.trivedi34@student.edu,Bhopal,Grade 12,Premium,Completed,2023-03-21,2023-09-13,261,947,56.96,147,150,Social Media
+35,Priya Sharma,priya.sharma35@student.edu,Hyderabad,Grade 10,Basic,Dropped,2023-12-27,2024-08-06,220,573,96.42,84,150,Word of Mouth
+36,Uday Singh,uday.singh36@student.edu,Chennai,Grade 11,Enterprise,Dropped,2022-11-04,2023-07-21,206,2422,68.81,49,150,Advertisement
+37,Zara Reddy,zara.reddy37@student.edu,Chennai,Grade 9,Free,Dropped,2023-09-23,2024-07-10,146,1721,60.09,148,150,Word of Mouth
+38,Uday Das,uday.das38@student.edu,Nagpur,Grade 7,Enterprise,Inactive,2023-03-29,2023-11-10,43,2324,66.08,85,150,Organic
+39,Neeraj Joshi,neeraj.joshi39@student.edu,Mumbai,Grade 6,Free,Inactive,2022-08-19,2022-11-28,243,596,61.88,147,150,Social Media
+40,Zara Chopra,zara.chopra40@student.edu,Mumbai,Grade 11,Free,Active,2023-02-14,2023-06-18,217,1792,42.31,132,150,Advertisement
+41,Ananya Pillai,ananya.pillai41@student.edu,Jaipur,Grade 7,Enterprise,Dropped,2022-09-13,2022-11-14,226,4135,59.87,140,150,Advertisement
+42,Ishaan Chopra,ishaan.chopra42@student.edu,Patna,Grade 7,Premium,Completed,2023-04-06,2023-08-16,122,2249,60.79,73,150,Social Media
+43,Rahul Mishra,rahul.mishra43@student.edu,Pune,Grade 7,Basic,Inactive,2022-11-24,2023-08-27,196,1251,79.45,16,150,Advertisement
+44,Siddharth Mishra,siddharth.mishra44@student.edu,Kolkata,Grade 6,Basic,Completed,2023-07-10,2024-03-04,199,4784,96.22,5,150,Word of Mouth
+45,Zara Chopra,zara.chopra45@student.edu,Chennai,Grade 12,Enterprise,Completed,2022-01-07,2022-07-06,275,4473,85.99,56,150,Advertisement
+46,Meera Nair,meera.nair46@student.edu,Hyderabad,Grade 9,Premium,Completed,2023-03-23,2023-11-26,84,3828,94.37,136,150,Organic
+47,Ritu Bhat,ritu.bhat47@student.edu,Hyderabad,Grade 6,Enterprise,Inactive,2023-08-01,2024-07-05,236,1488,33.52,97,150,School Referral
+48,Lokesh Das,lokesh.das48@student.edu,Patna,Grade 9,Premium,Completed,2022-12-01,2023-05-22,129,670,62.92,138,150,Organic
+49,Vivek Rao,vivek.rao49@student.edu,Patna,Grade 11,Free,Active,2023-10-28,2023-12-02,126,1633,88.75,39,150,Social Media
+50,Gaurav Chopra,gaurav.chopra50@student.edu,Ahmedabad,Grade 7,Enterprise,Dropped,2023-11-17,2024-01-14,188,1374,72.41,29,150,Social Media
+51,Tanvi Singh,tanvi.singh51@student.edu,Coimbatore,Grade 8,Enterprise,Completed,2023-08-16,2023-08-29,101,622,71.45,62,150,Organic
+52,Tanvi Trivedi,tanvi.trivedi52@student.edu,Patna,Grade 6,Premium,Completed,2022-05-04,2023-02-17,189,564,65.42,87,150,Organic
+53,Siddharth Chopra,siddharth.chopra53@student.edu,Delhi,Grade 11,Enterprise,Inactive,2022-04-19,2022-11-26,222,1442,81.37,69,150,Word of Mouth
+54,Ajay Chopra,ajay.chopra54@student.edu,Ranchi,Grade 11,Premium,Dropped,2023-04-22,2023-12-01,125,709,49.52,115,150,Social Media
+55,Divya Bhat,divya.bhat55@student.edu,Kolkata,Grade 8,Free,Completed,2023-09-17,2024-08-24,166,1489,64.13,90,150,School Referral
+56,Varsha Nair,varsha.nair56@student.edu,Coimbatore,Grade 8,Free,Inactive,2023-09-03,2024-08-27,43,1977,80.41,125,150,Word of Mouth
+57,Neeraj Chopra,neeraj.chopra57@student.edu,Jaipur,Grade 9,Free,Active,2023-10-24,2024-10-22,150,1815,58.31,62,150,School Referral
+58,Yashvi Chopra,yashvi.chopra58@student.edu,Delhi,Grade 9,Premium,Dropped,2023-07-21,2024-04-17,232,2219,51.46,59,150,Organic
+59,Kavya Mishra,kavya.mishra59@student.edu,Patna,Grade 11,Basic,Inactive,2022-05-03,2023-02-01,110,3966,49.35,150,150,Word of Mouth
+60,Sneha Singh,sneha.singh60@student.edu,Bangalore,Grade 8,Basic,Dropped,2022-07-18,2022-12-16,7,4375,38.86,11,150,Organic
+61,Sneha Kumar,sneha.kumar61@student.edu,Pune,Grade 12,Free,Dropped,2023-10-16,2024-06-23,240,3921,60.83,47,150,Organic
+62,Priya Chopra,priya.chopra62@student.edu,Kolkata,Grade 9,Free,Active,2022-04-27,2022-05-30,77,1222,86.78,77,150,Organic
+63,Neeraj Singh,neeraj.singh63@student.edu,Ahmedabad,Grade 10,Basic,Completed,2023-07-26,2024-02-24,230,3626,50.81,150,150,Advertisement
+64,Tanvi Bhat,tanvi.bhat64@student.edu,Ahmedabad,Grade 11,Free,Inactive,2023-09-28,2023-10-28,108,2167,76.23,40,150,Social Media
+65,Jaya Pillai,jaya.pillai65@student.edu,Hyderabad,Grade 9,Enterprise,Completed,2022-03-18,2022-06-06,149,267,46.2,72,150,Advertisement
+66,Bhavya Rao,bhavya.rao66@student.edu,Ahmedabad,Grade 11,Basic,Completed,2022-09-28,2023-08-14,58,4461,45.74,38,150,School Referral
+67,Harini Verma,harini.verma67@student.edu,Patna,Grade 8,Premium,Completed,2022-03-03,2022-05-26,63,3839,78.21,103,150,School Referral
+68,Rohan Pillai,rohan.pillai68@student.edu,Pune,Grade 10,Free,Completed,2023-05-21,2023-12-31,165,4945,47.53,23,150,Social Media
+69,Aditi Nair,aditi.nair69@student.edu,Patna,Grade 12,Basic,Completed,2023-08-14,2023-09-03,265,3622,94.13,46,150,Word of Mouth
+70,Pooja Chopra,pooja.chopra70@student.edu,Delhi,Grade 9,Premium,Dropped,2022-04-04,2022-11-30,53,1317,53.09,126,150,School Referral
+71,Ritu Pillai,ritu.pillai71@student.edu,Pune,Grade 8,Premium,Dropped,2022-02-07,2022-09-27,59,3311,90.54,0,150,Word of Mouth
+72,Divya Patel,divya.patel72@student.edu,Lucknow,Grade 8,Enterprise,Completed,2022-02-25,2022-06-01,26,1667,48.69,33,150,School Referral
+73,Kunal Chopra,kunal.chopra73@student.edu,Nagpur,Grade 10,Basic,Inactive,2022-05-05,2022-05-19,159,4512,30.96,104,150,Organic
+74,Meera Singh,meera.singh74@student.edu,Nagpur,Grade 12,Basic,Completed,2023-04-18,2023-06-17,149,4168,79.38,106,150,Advertisement
+75,Amit Rao,amit.rao75@student.edu,Mumbai,Grade 9,Basic,Inactive,2023-04-13,2024-01-20,35,2263,84.09,106,150,School Referral
+76,Rohan Nair,rohan.nair76@student.edu,Bhopal,Grade 8,Enterprise,Inactive,2022-01-03,2022-05-27,228,4412,63.9,85,150,Word of Mouth
+77,Ajay Iyer,ajay.iyer77@student.edu,Ranchi,Grade 7,Basic,Completed,2023-04-12,2023-09-23,119,3365,33.06,121,150,Advertisement
+78,Zara Kumar,zara.kumar78@student.edu,Mumbai,Grade 10,Premium,Active,2023-05-23,2023-06-10,225,816,66.82,116,150,Organic
+79,Harini Patel,harini.patel79@student.edu,Pune,Grade 9,Premium,Dropped,2023-11-02,2024-01-20,203,657,89.62,136,150,Advertisement
+80,Uday Chopra,uday.chopra80@student.edu,Ahmedabad,Grade 6,Basic,Dropped,2023-07-09,2023-07-27,116,740,60.38,25,150,Organic
+81,Kunal Reddy,kunal.reddy81@student.edu,Coimbatore,Grade 6,Free,Dropped,2023-12-12,2024-05-13,28,2403,55.09,110,150,Social Media
+82,Neeraj Malhotra,neeraj.malhotra82@student.edu,Nagpur,Grade 12,Basic,Inactive,2023-02-26,2023-12-12,89,646,72.66,97,150,Word of Mouth
+83,Neeraj Chopra,neeraj.chopra83@student.edu,Bangalore,Grade 9,Premium,Completed,2023-08-21,2023-11-02,130,76,92.92,119,150,School Referral
+84,Ajay Reddy,ajay.reddy84@student.edu,Delhi,Grade 10,Premium,Completed,2022-03-17,2022-10-29,128,3742,89.17,50,150,Advertisement
+85,Amit Singh,amit.singh85@student.edu,Ahmedabad,Grade 8,Premium,Dropped,2022-08-31,2023-03-14,11,3242,49.21,144,150,Organic
+86,Shruti Joshi,shruti.joshi86@student.edu,Patna,Grade 8,Basic,Inactive,2022-08-24,2023-06-30,128,1120,73.98,10,150,School Referral
+87,Kunal Sharma,kunal.sharma87@student.edu,Bhopal,Grade 7,Free,Dropped,2023-08-17,2024-02-19,167,3403,42.29,33,150,Word of Mouth
+88,Yashvi Malhotra,yashvi.malhotra88@student.edu,Ranchi,Grade 7,Premium,Completed,2023-05-29,2023-10-15,151,2774,86.3,119,150,Organic
+89,Harini Rao,harini.rao89@student.edu,Kolkata,Grade 12,Premium,Active,2023-11-24,2024-11-03,202,114,48.51,31,150,Advertisement
+90,Yashvi Nair,yashvi.nair90@student.edu,Ranchi,Grade 11,Premium,Active,2023-08-22,2024-03-04,119,3862,31.75,143,150,School Referral
+91,Meera Verma,meera.verma91@student.edu,Coimbatore,Grade 11,Premium,Completed,2023-10-13,2024-06-06,59,1145,33.17,9,150,School Referral
+92,Shruti Singh,shruti.singh92@student.edu,Coimbatore,Grade 10,Basic,Completed,2022-04-10,2022-08-08,232,3039,76.93,138,150,Advertisement
+93,Harini Patel,harini.patel93@student.edu,Ranchi,Grade 9,Enterprise,Dropped,2023-11-02,2023-12-22,16,3035,45.21,113,150,Social Media
+94,Yashvi Singh,yashvi.singh94@student.edu,Lucknow,Grade 11,Premium,Active,2023-12-04,2024-06-09,203,2260,43.29,31,150,Advertisement
+95,Chetan Mehta,chetan.mehta95@student.edu,Ahmedabad,Grade 6,Free,Dropped,2023-10-20,2024-09-11,124,1031,85.09,52,150,Organic
+96,Lokesh Bhat,lokesh.bhat96@student.edu,Delhi,Grade 12,Basic,Active,2022-08-10,2022-12-07,141,1185,99.13,138,150,School Referral
+97,Jaya Singh,jaya.singh97@student.edu,Mumbai,Grade 6,Premium,Inactive,2023-11-08,2023-11-21,165,129,42.2,13,150,Social Media
+98,Siddharth Malhotra,siddharth.malhotra98@student.edu,Jaipur,Grade 9,Premium,Active,2022-04-27,2022-05-29,231,4127,45.51,11,150,Word of Mouth
+99,Tanvi Das,tanvi.das99@student.edu,Hyderabad,Grade 9,Enterprise,Completed,2023-10-21,2023-11-05,55,4016,79.87,113,150,Organic
+100,Chetan Mishra,chetan.mishra100@student.edu,Pune,Grade 7,Premium,Dropped,2023-09-15,2023-11-29,195,4893,67.14,116,150,Word of Mouth
+101,Pooja Singh,pooja.singh101@student.edu,Ranchi,Grade 11,Basic,Completed,2023-12-20,2024-02-16,231,1871,58.97,116,150,Advertisement
+102,Siddharth Singh,siddharth.singh102@student.edu,Delhi,Grade 11,Premium,Dropped,2022-11-17,2023-06-23,78,3885,34.7,21,150,Organic
+103,Pooja Singh,pooja.singh103@student.edu,Lucknow,Grade 6,Premium,Active,2023-01-17,2023-03-24,210,2896,91.15,108,150,Organic
+104,Sneha Trivedi,sneha.trivedi104@student.edu,Pune,Grade 10,Basic,Inactive,2022-11-16,2023-05-15,246,1837,89.31,89,150,Word of Mouth
+105,Yashvi Singh,yashvi.singh105@student.edu,Bangalore,Grade 12,Enterprise,Active,2022-10-13,2023-08-02,136,237,42.63,79,150,School Referral
+106,Vivek Patil,vivek.patil106@student.edu,Ahmedabad,Grade 11,Enterprise,Active,2022-07-05,2022-09-16,72,251,36.42,135,150,Social Media
+107,Zara Patel,zara.patel107@student.edu,Mumbai,Grade 8,Premium,Dropped,2023-04-10,2023-10-01,290,4884,35.95,13,150,Social Media
+108,Ishaan Trivedi,ishaan.trivedi108@student.edu,Pune,Grade 8,Enterprise,Completed,2022-02-20,2023-01-31,248,4973,60.94,69,150,Social Media
+109,Rohan Singh,rohan.singh109@student.edu,Pune,Grade 8,Enterprise,Dropped,2022-12-20,2023-07-28,23,1806,57.67,14,150,Organic
+110,Lokesh Joshi,lokesh.joshi110@student.edu,Patna,Grade 8,Premium,Dropped,2022-08-05,2022-10-14,61,63,64.82,110,150,Social Media
+111,Gaurav Iyer,gaurav.iyer111@student.edu,Bangalore,Grade 10,Premium,Active,2023-06-30,2024-06-24,203,346,60.54,117,150,Organic
+112,Uday Bhat,uday.bhat112@student.edu,Kolkata,Grade 11,Enterprise,Dropped,2023-03-16,2024-01-03,58,3318,31.46,83,150,Social Media
+113,Divya Gupta,divya.gupta113@student.edu,Ranchi,Grade 6,Basic,Completed,2022-04-01,2022-11-10,205,4292,35.51,79,150,School Referral
+114,Meera Mishra,meera.mishra114@student.edu,Lucknow,Grade 11,Free,Inactive,2022-06-22,2022-07-31,178,2876,80.92,37,150,Social Media
+115,Deepa Kumar,deepa.kumar115@student.edu,Mumbai,Grade 10,Basic,Active,2022-09-20,2022-12-30,90,4047,62.48,144,150,Word of Mouth
+116,Kunal Bhat,kunal.bhat116@student.edu,Ahmedabad,Grade 8,Premium,Inactive,2023-10-21,2024-09-10,225,559,62.82,77,150,School Referral
+117,Ananya Gupta,ananya.gupta117@student.edu,Chennai,Grade 9,Enterprise,Active,2023-06-04,2023-07-11,29,3020,88.22,19,150,Organic
+118,Rohan Iyer,rohan.iyer118@student.edu,Lucknow,Grade 12,Free,Completed,2023-04-19,2024-02-10,292,1542,52.51,121,150,Word of Mouth
+119,Harini Sharma,harini.sharma119@student.edu,Patna,Grade 12,Premium,Active,2023-04-07,2023-05-29,258,1413,32.74,112,150,Advertisement
+120,Nisha Malhotra,nisha.malhotra120@student.edu,Delhi,Grade 8,Premium,Completed,2023-09-17,2023-12-07,209,2771,77.52,13,150,School Referral
+121,Bhavya Mishra,bhavya.mishra121@student.edu,Nagpur,Grade 9,Premium,Dropped,2022-04-07,2023-01-17,76,2730,35.71,36,150,School Referral
+122,Tanvi Iyer,tanvi.iyer122@student.edu,Bhopal,Grade 6,Premium,Completed,2022-05-13,2023-03-13,168,1046,76.91,134,150,Organic
+123,Pooja Malhotra,pooja.malhotra123@student.edu,Delhi,Grade 8,Basic,Inactive,2023-01-06,2023-01-15,174,3983,43.44,35,150,Social Media
+124,Bhavya Joshi,bhavya.joshi124@student.edu,Patna,Grade 10,Free,Dropped,2022-04-14,2022-12-29,67,4892,56.37,41,150,Social Media
+125,Ishaan Das,ishaan.das125@student.edu,Delhi,Grade 11,Basic,Completed,2022-02-14,2022-09-12,145,3677,46.38,61,150,School Referral
+126,Amit Mehta,amit.mehta126@student.edu,Ahmedabad,Grade 9,Enterprise,Dropped,2023-01-12,2023-12-25,195,4119,66.92,41,150,Social Media
+127,Gaurav Nair,gaurav.nair127@student.edu,Jaipur,Grade 12,Premium,Active,2022-02-23,2023-01-17,264,1021,49.95,41,150,School Referral
+128,Kunal Malhotra,kunal.malhotra128@student.edu,Pune,Grade 7,Enterprise,Dropped,2022-05-31,2023-01-09,13,3398,33.73,128,150,School Referral
+129,Neeraj Iyer,neeraj.iyer129@student.edu,Bangalore,Grade 6,Premium,Active,2022-03-25,2022-10-02,171,1196,39.63,73,150,Advertisement
+130,Gaurav Chopra,gaurav.chopra130@student.edu,Hyderabad,Grade 6,Free,Dropped,2023-04-05,2024-02-14,110,1224,68.42,135,150,Advertisement
+131,Farhan Joshi,farhan.joshi131@student.edu,Pune,Grade 6,Basic,Completed,2022-09-01,2023-02-02,234,514,37.76,127,150,Word of Mouth
+132,Ajay Patil,ajay.patil132@student.edu,Ahmedabad,Grade 7,Basic,Dropped,2023-10-10,2024-06-29,219,12,73.04,61,150,Word of Mouth
+133,Siddharth Reddy,siddharth.reddy133@student.edu,Pune,Grade 10,Premium,Active,2023-11-12,2024-10-19,269,4457,65.51,129,150,Word of Mouth
+134,Aditi Iyer,aditi.iyer134@student.edu,Nagpur,Grade 9,Premium,Dropped,2023-04-27,2023-05-19,8,2925,85.2,88,150,Social Media
+135,Deepa Bhat,deepa.bhat135@student.edu,Hyderabad,Grade 8,Premium,Inactive,2022-12-07,2023-02-13,237,3920,74.22,34,150,Organic
+136,Divya Sharma,divya.sharma136@student.edu,Hyderabad,Grade 12,Basic,Active,2022-10-28,2023-02-08,161,2540,66.08,139,150,Advertisement
+137,Priya Sharma,priya.sharma137@student.edu,Chennai,Grade 8,Free,Dropped,2023-10-25,2024-01-30,139,1019,85.95,111,150,Advertisement
+138,Kunal Iyer,kunal.iyer138@student.edu,Jaipur,Grade 11,Enterprise,Dropped,2022-12-14,2023-03-19,265,2184,86.08,108,150,Organic
+139,Pooja Trivedi,pooja.trivedi139@student.edu,Chennai,Grade 8,Free,Active,2022-07-04,2023-04-09,167,2421,51.45,109,150,Social Media
+140,Kunal Gupta,kunal.gupta140@student.edu,Bhopal,Grade 12,Premium,Completed,2023-04-03,2023-04-24,140,469,35.25,103,150,School Referral
+141,Rohan Reddy,rohan.reddy141@student.edu,Ranchi,Grade 10,Enterprise,Active,2022-02-01,2022-04-15,64,550,46.52,93,150,School Referral
+142,Zara Bhat,zara.bhat142@student.edu,Mumbai,Grade 11,Enterprise,Dropped,2022-02-03,2022-12-09,190,3636,83.42,146,150,Social Media
+143,Nisha Gupta,nisha.gupta143@student.edu,Nagpur,Grade 8,Basic,Active,2023-02-12,2023-07-22,13,1524,64.93,99,150,Word of Mouth
+144,Farhan Nair,farhan.nair144@student.edu,Jaipur,Grade 7,Premium,Completed,2022-09-24,2023-09-19,102,1004,39.5,18,150,Advertisement
+145,Jaya Das,jaya.das145@student.edu,Ranchi,Grade 8,Premium,Active,2022-03-31,2023-03-15,281,4441,50.33,76,150,Social Media
+146,Jaya Gupta,jaya.gupta146@student.edu,Pune,Grade 7,Basic,Inactive,2023-06-05,2023-09-27,252,215,55.26,146,150,School Referral
+147,Divya Pillai,divya.pillai147@student.edu,Coimbatore,Grade 6,Free,Dropped,2022-05-13,2023-03-22,203,3921,66.8,104,150,Word of Mouth
+148,Bhavya Kumar,bhavya.kumar148@student.edu,Pune,Grade 9,Enterprise,Dropped,2022-11-21,2023-10-15,65,4516,74.79,46,150,Social Media
+149,Pooja Malhotra,pooja.malhotra149@student.edu,Lucknow,Grade 7,Premium,Inactive,2022-02-26,2022-04-30,82,2643,95.43,57,150,School Referral
+150,Nisha Joshi,nisha.joshi150@student.edu,Bangalore,Grade 11,Premium,Inactive,2022-03-22,2022-07-28,155,4370,36.54,43,150,Word of Mouth
+151,Harini Reddy,harini.reddy151@student.edu,Bhopal,Grade 10,Premium,Active,2023-11-06,2024-09-20,14,665,33.18,147,150,School Referral
+152,Lokesh Bhat,lokesh.bhat152@student.edu,Nagpur,Grade 6,Enterprise,Dropped,2023-03-03,2024-01-13,154,3956,47.14,103,150,School Referral
+153,Divya Verma,divya.verma153@student.edu,Mumbai,Grade 9,Enterprise,Completed,2023-12-07,2024-01-06,237,1671,53.81,36,150,School Referral
+154,Uday Gupta,uday.gupta154@student.edu,Patna,Grade 8,Free,Dropped,2023-02-13,2023-04-20,123,3821,38.58,115,150,Social Media
+155,Harini Singh,harini.singh155@student.edu,Kolkata,Grade 12,Enterprise,Inactive,2022-02-21,2022-07-19,81,2682,95.36,80,150,Social Media
+156,Ishaan Chopra,ishaan.chopra156@student.edu,Jaipur,Grade 8,Enterprise,Active,2023-06-12,2024-02-06,46,3221,65.38,61,150,Social Media
+157,Vivek Sharma,vivek.sharma157@student.edu,Jaipur,Grade 10,Enterprise,Dropped,2022-02-21,2022-07-15,274,66,89.3,110,150,Social Media
+158,Priya Gupta,priya.gupta158@student.edu,Hyderabad,Grade 9,Free,Inactive,2023-02-17,2023-08-23,185,4532,50.2,98,150,Word of Mouth
+159,Kunal Pillai,kunal.pillai159@student.edu,Nagpur,Grade 10,Free,Inactive,2022-10-14,2023-08-29,49,3226,56.12,86,150,Word of Mouth
+160,Yashvi Kumar,yashvi.kumar160@student.edu,Lucknow,Grade 9,Free,Active,2022-07-23,2023-05-27,19,1122,79.95,121,150,Word of Mouth
+161,Divya Kumar,divya.kumar161@student.edu,Mumbai,Grade 8,Premium,Inactive,2023-09-13,2024-06-02,201,2451,71.56,129,150,Word of Mouth
+162,Ajay Chopra,ajay.chopra162@student.edu,Chennai,Grade 9,Free,Dropped,2023-12-27,2024-10-10,169,897,98.59,149,150,School Referral
+163,Aditi Trivedi,aditi.trivedi163@student.edu,Nagpur,Grade 12,Basic,Active,2023-05-01,2023-09-13,298,3935,41.94,97,150,Social Media
+164,Neeraj Sharma,neeraj.sharma164@student.edu,Pune,Grade 7,Free,Completed,2023-08-10,2024-08-02,160,3430,40.6,52,150,Advertisement
+165,Rohan Trivedi,rohan.trivedi165@student.edu,Bhopal,Grade 7,Basic,Dropped,2023-04-28,2023-05-29,244,4304,56.38,44,150,Advertisement
+166,Ajay Mishra,ajay.mishra166@student.edu,Nagpur,Grade 12,Premium,Completed,2023-07-14,2024-01-11,98,2019,49.53,76,150,Social Media
+167,Tanvi Joshi,tanvi.joshi167@student.edu,Bhopal,Grade 11,Enterprise,Dropped,2023-12-23,2024-04-07,245,2857,69.23,70,150,School Referral
+168,Farhan Bhat,farhan.bhat168@student.edu,Kolkata,Grade 9,Premium,Inactive,2023-11-24,2024-08-28,148,344,50.13,20,150,School Referral
+169,Kunal Nair,kunal.nair169@student.edu,Bangalore,Grade 12,Premium,Dropped,2023-05-06,2023-08-23,70,894,73.1,150,150,Social Media
+170,Neeraj Sharma,neeraj.sharma170@student.edu,Bangalore,Grade 11,Basic,Active,2023-11-17,2024-08-14,51,3385,53.12,120,150,Organic
+171,Gaurav Patil,gaurav.patil171@student.edu,Kolkata,Grade 11,Enterprise,Completed,2023-07-18,2023-10-06,102,2353,52.48,15,150,Organic
+172,Meera Pillai,meera.pillai172@student.edu,Kolkata,Grade 12,Basic,Active,2022-02-08,2022-05-08,203,4058,43.04,74,150,Organic
+173,Aarav Joshi,aarav.joshi173@student.edu,Pune,Grade 8,Premium,Completed,2023-08-05,2024-06-08,278,4295,64.57,34,150,Word of Mouth
+174,Divya Nair,divya.nair174@student.edu,Delhi,Grade 7,Enterprise,Dropped,2022-07-17,2022-09-12,95,115,81.56,75,150,Word of Mouth
+175,Kavya Reddy,kavya.reddy175@student.edu,Coimbatore,Grade 9,Enterprise,Dropped,2023-09-18,2024-08-10,44,3283,76.85,47,150,Social Media
+176,Amit Mishra,amit.mishra176@student.edu,Chennai,Grade 9,Basic,Completed,2022-09-12,2022-09-15,136,2700,51.14,146,150,Organic
+177,Priya Gupta,priya.gupta177@student.edu,Hyderabad,Grade 11,Free,Completed,2023-12-11,2024-04-09,157,1308,58.38,128,150,School Referral
+178,Farhan Joshi,farhan.joshi178@student.edu,Bangalore,Grade 7,Basic,Completed,2023-01-12,2023-11-22,78,3727,82.34,95,150,Advertisement
+179,Amit Pillai,amit.pillai179@student.edu,Patna,Grade 7,Free,Completed,2023-11-12,2024-03-02,270,2963,35.47,144,150,Organic
+180,Ananya Pillai,ananya.pillai180@student.edu,Ahmedabad,Grade 10,Basic,Inactive,2023-06-02,2023-09-13,167,4262,60.93,52,150,Word of Mouth
+181,Shruti Verma,shruti.verma181@student.edu,Patna,Grade 6,Enterprise,Inactive,2023-06-07,2024-01-21,262,3403,61.98,14,150,Word of Mouth
+182,Divya Joshi,divya.joshi182@student.edu,Chennai,Grade 12,Free,Inactive,2022-01-23,2022-08-13,296,598,33.17,88,150,Organic
+183,Ajay Sharma,ajay.sharma183@student.edu,Hyderabad,Grade 8,Enterprise,Inactive,2022-03-12,2022-11-08,69,3443,56.21,97,150,Advertisement
+184,Zara Iyer,zara.iyer184@student.edu,Nagpur,Grade 12,Basic,Dropped,2022-03-24,2023-03-08,60,1462,99.5,100,150,Word of Mouth
+185,Gaurav Rao,gaurav.rao185@student.edu,Chennai,Grade 9,Enterprise,Completed,2022-01-04,2022-01-15,117,2027,62.24,39,150,School Referral
+186,Kavya Singh,kavya.singh186@student.edu,Kolkata,Grade 10,Free,Inactive,2022-02-02,2023-01-06,105,551,37.06,8,150,Advertisement
+187,Ananya Rao,ananya.rao187@student.edu,Jaipur,Grade 7,Basic,Active,2022-02-15,2022-09-08,71,4127,99.54,59,150,Word of Mouth
+188,Uday Bhat,uday.bhat188@student.edu,Ranchi,Grade 8,Basic,Dropped,2023-09-05,2024-08-14,73,4270,45.47,76,150,School Referral
+189,Ananya Pillai,ananya.pillai189@student.edu,Nagpur,Grade 11,Enterprise,Completed,2023-08-29,2023-11-26,24,2821,95.91,97,150,Word of Mouth
+190,Uday Patel,uday.patel190@student.edu,Chennai,Grade 9,Basic,Completed,2023-02-23,2023-05-10,123,1846,51.05,36,150,Advertisement
+191,Ananya Pillai,ananya.pillai191@student.edu,Lucknow,Grade 10,Basic,Completed,2023-02-27,2023-09-28,124,2088,44.23,20,150,Advertisement
+192,Yashvi Verma,yashvi.verma192@student.edu,Hyderabad,Grade 8,Enterprise,Active,2023-07-03,2023-10-08,37,1541,86.33,150,150,Word of Mouth
+193,Lokesh Chopra,lokesh.chopra193@student.edu,Chennai,Grade 6,Basic,Inactive,2022-08-02,2023-01-19,60,3923,94.01,52,150,Advertisement
+194,Neeraj Pillai,neeraj.pillai194@student.edu,Kolkata,Grade 9,Premium,Dropped,2022-11-26,2023-04-19,133,2946,65.9,127,150,Advertisement
+195,Deepa Chopra,deepa.chopra195@student.edu,Delhi,Grade 8,Enterprise,Active,2022-11-24,2023-03-08,288,1812,81.89,4,150,School Referral
+196,Siddharth Joshi,siddharth.joshi196@student.edu,Delhi,Grade 7,Enterprise,Inactive,2022-06-06,2022-09-14,255,4510,75.82,86,150,School Referral
+197,Shruti Chopra,shruti.chopra197@student.edu,Bhopal,Grade 12,Premium,Inactive,2023-04-17,2023-07-12,71,4477,64.18,138,150,Organic
+198,Nisha Sharma,nisha.sharma198@student.edu,Hyderabad,Grade 12,Free,Completed,2022-03-18,2023-02-23,70,1895,34.76,38,150,Organic
+199,Lokesh Malhotra,lokesh.malhotra199@student.edu,Hyderabad,Grade 10,Enterprise,Completed,2023-04-12,2023-10-20,8,54,67.25,105,150,Organic
+200,Aditi Malhotra,aditi.malhotra200@student.edu,Chennai,Grade 6,Enterprise,Inactive,2022-10-09,2023-07-10,54,789,66.71,61,150,Social Media
+201,Nisha Nair,nisha.nair201@student.edu,Patna,Grade 9,Free,Dropped,2022-12-29,2023-05-14,207,3760,69.55,57,150,School Referral
+202,Chetan Sharma,chetan.sharma202@student.edu,Kolkata,Grade 9,Enterprise,Active,2022-04-06,2022-10-30,4,1403,35.79,111,150,School Referral
+203,Deepa Malhotra,deepa.malhotra203@student.edu,Bangalore,Grade 12,Enterprise,Dropped,2022-02-13,2022-06-10,23,609,77.91,71,150,Word of Mouth
+204,Arjun Reddy,arjun.reddy204@student.edu,Bangalore,Grade 10,Basic,Completed,2022-11-19,2022-11-27,39,2451,41.37,61,150,Word of Mouth
+205,Zara Pillai,zara.pillai205@student.edu,Patna,Grade 11,Basic,Active,2022-12-06,2023-06-20,256,2833,33.76,111,150,Social Media
+206,Bhavya Mishra,bhavya.mishra206@student.edu,Ahmedabad,Grade 9,Premium,Active,2023-09-12,2024-07-22,139,3690,64.34,91,150,Word of Mouth
+207,Zara Patel,zara.patel207@student.edu,Ahmedabad,Grade 11,Enterprise,Active,2022-07-10,2023-06-23,151,2018,79.92,21,150,School Referral
+208,Harini Iyer,harini.iyer208@student.edu,Mumbai,Grade 11,Enterprise,Dropped,2023-12-30,2024-11-18,184,872,36.41,78,150,Advertisement
+209,Yashvi Nair,yashvi.nair209@student.edu,Pune,Grade 7,Enterprise,Completed,2022-04-15,2022-06-21,285,4544,65.87,26,150,Organic
+210,Chetan Gupta,chetan.gupta210@student.edu,Ahmedabad,Grade 10,Premium,Completed,2023-07-22,2023-09-07,6,2390,58.97,21,150,Word of Mouth
+211,Neeraj Bhat,neeraj.bhat211@student.edu,Nagpur,Grade 9,Basic,Inactive,2023-06-18,2023-09-12,137,2466,48.79,37,150,Organic
+212,Ishaan Patel,ishaan.patel212@student.edu,Chennai,Grade 9,Free,Dropped,2022-10-10,2023-05-13,128,2020,80.46,126,150,Word of Mouth
+213,Kavya Das,kavya.das213@student.edu,Chennai,Grade 6,Enterprise,Dropped,2022-04-20,2022-06-28,194,2699,60.82,110,150,Word of Mouth
+214,Gaurav Joshi,gaurav.joshi214@student.edu,Bhopal,Grade 7,Enterprise,Dropped,2022-11-25,2023-09-29,90,3262,97.81,74,150,Advertisement
+215,Neeraj Mishra,neeraj.mishra215@student.edu,Ranchi,Grade 12,Enterprise,Dropped,2023-01-21,2023-06-13,58,4619,43.99,139,150,Social Media
+216,Aditi Das,aditi.das216@student.edu,Jaipur,Grade 12,Premium,Active,2023-12-27,2024-04-12,209,4090,39.74,77,150,Social Media
+217,Priya Kumar,priya.kumar217@student.edu,Pune,Grade 9,Enterprise,Completed,2023-03-10,2023-09-19,273,4150,94.64,107,150,Word of Mouth
+218,Arjun Gupta,arjun.gupta218@student.edu,Ahmedabad,Grade 11,Free,Active,2023-12-20,2024-09-19,127,2908,41.64,11,150,Word of Mouth
+219,Ritu Mishra,ritu.mishra219@student.edu,Hyderabad,Grade 6,Premium,Inactive,2023-03-17,2023-05-10,261,4249,69.06,147,150,Social Media
+220,Kunal Gupta,kunal.gupta220@student.edu,Patna,Grade 11,Basic,Dropped,2023-02-05,2023-09-30,12,3954,37.32,106,150,Organic
+221,Farhan Kumar,farhan.kumar221@student.edu,Delhi,Grade 9,Basic,Completed,2022-12-23,2023-05-31,178,3900,36.83,115,150,School Referral
+222,Bhavya Joshi,bhavya.joshi222@student.edu,Pune,Grade 6,Premium,Active,2022-02-15,2023-02-13,84,1998,66.12,141,150,Social Media
+223,Varsha Pillai,varsha.pillai223@student.edu,Bangalore,Grade 12,Enterprise,Inactive,2023-03-13,2023-11-04,95,3540,57.69,50,150,Advertisement
+224,Pooja Iyer,pooja.iyer224@student.edu,Bangalore,Grade 7,Premium,Active,2022-01-05,2022-12-31,295,833,85.97,137,150,Social Media
+225,Yashvi Mishra,yashvi.mishra225@student.edu,Pune,Grade 8,Enterprise,Dropped,2022-07-21,2023-03-12,198,3215,71.09,89,150,School Referral
+226,Divya Trivedi,divya.trivedi226@student.edu,Bhopal,Grade 12,Premium,Active,2022-06-26,2023-06-05,68,2565,38.25,78,150,Organic
+227,Jaya Gupta,jaya.gupta227@student.edu,Lucknow,Grade 9,Enterprise,Inactive,2023-12-12,2024-02-22,294,3143,59.61,124,150,Word of Mouth
+228,Jaya Pillai,jaya.pillai228@student.edu,Chennai,Grade 7,Basic,Dropped,2022-06-20,2023-02-25,230,439,90.59,2,150,Advertisement
+229,Gaurav Mehta,gaurav.mehta229@student.edu,Lucknow,Grade 11,Enterprise,Completed,2023-01-29,2023-11-12,251,3404,79.71,113,150,Advertisement
+230,Ishaan Verma,ishaan.verma230@student.edu,Patna,Grade 12,Basic,Dropped,2023-08-02,2023-08-17,16,2251,45.74,73,150,Social Media
+231,Divya Bhat,divya.bhat231@student.edu,Lucknow,Grade 6,Free,Dropped,2023-05-23,2024-02-28,278,3005,67.94,10,150,Advertisement
+232,Ajay Mehta,ajay.mehta232@student.edu,Bhopal,Grade 12,Basic,Dropped,2023-03-12,2023-05-03,16,3684,48.4,22,150,Advertisement
+233,Farhan Rao,farhan.rao233@student.edu,Bhopal,Grade 8,Enterprise,Inactive,2022-08-03,2023-05-31,71,1692,86.95,15,150,Word of Mouth
+234,Vivek Pillai,vivek.pillai234@student.edu,Lucknow,Grade 7,Premium,Dropped,2022-10-15,2023-08-16,148,4691,48.71,131,150,Organic
+235,Gaurav Patel,gaurav.patel235@student.edu,Ranchi,Grade 11,Basic,Inactive,2022-03-02,2022-07-21,127,1198,79.8,63,150,Advertisement
+236,Shruti Kumar,shruti.kumar236@student.edu,Chennai,Grade 11,Enterprise,Completed,2023-08-15,2024-07-03,231,618,74.35,23,150,Advertisement
+237,Rohan Nair,rohan.nair237@student.edu,Jaipur,Grade 9,Premium,Active,2023-12-13,2024-06-18,47,3755,74.44,91,150,Organic
+238,Ajay Iyer,ajay.iyer238@student.edu,Ranchi,Grade 7,Enterprise,Dropped,2022-08-12,2023-03-19,165,2323,53.64,147,150,Social Media
+239,Shruti Mishra,shruti.mishra239@student.edu,Hyderabad,Grade 6,Enterprise,Active,2023-11-30,2023-12-24,63,1294,60.89,0,150,Advertisement
+240,Kavya Kumar,kavya.kumar240@student.edu,Mumbai,Grade 12,Premium,Active,2023-10-28,2024-03-30,184,2051,35.77,42,150,Organic
+241,Ritu Joshi,ritu.joshi241@student.edu,Kolkata,Grade 11,Free,Active,2023-12-18,2024-04-15,0,1748,63.38,33,150,Word of Mouth
+242,Meera Malhotra,meera.malhotra242@student.edu,Hyderabad,Grade 6,Premium,Active,2023-11-28,2024-07-12,216,1082,63.44,58,150,Advertisement
+243,Chetan Singh,chetan.singh243@student.edu,Delhi,Grade 8,Basic,Completed,2022-04-16,2022-09-23,68,1170,34.79,144,150,Organic
+244,Ishaan Das,ishaan.das244@student.edu,Nagpur,Grade 11,Basic,Completed,2022-12-26,2023-04-14,226,1779,36.07,25,150,Social Media
+245,Farhan Bhat,farhan.bhat245@student.edu,Kolkata,Grade 8,Basic,Inactive,2023-01-29,2023-07-27,141,690,47.37,72,150,Organic
+246,Tanvi Mehta,tanvi.mehta246@student.edu,Lucknow,Grade 7,Enterprise,Dropped,2023-06-15,2024-04-20,27,1960,64.64,28,150,Social Media
+247,Shruti Trivedi,shruti.trivedi247@student.edu,Coimbatore,Grade 6,Premium,Dropped,2022-03-14,2022-12-09,67,3168,90.26,145,150,Advertisement
+248,Yashvi Pillai,yashvi.pillai248@student.edu,Patna,Grade 9,Free,Active,2023-12-01,2024-02-27,300,553,30.97,55,150,Organic
+249,Ananya Iyer,ananya.iyer249@student.edu,Nagpur,Grade 11,Enterprise,Completed,2023-06-03,2023-10-27,205,675,74.84,137,150,Word of Mouth
+250,Harini Nair,harini.nair250@student.edu,Pune,Grade 10,Basic,Inactive,2022-03-27,2022-09-01,274,2676,57.35,16,150,School Referral
+251,Pooja Rao,pooja.rao251@student.edu,Pune,Grade 9,Free,Completed,2022-03-01,2022-07-04,28,2533,76.63,44,150,Organic
+252,Aarav Kumar,aarav.kumar252@student.edu,Mumbai,Grade 9,Premium,Dropped,2023-12-20,2023-12-25,85,3046,38.89,68,150,Organic
+253,Aditi Mishra,aditi.mishra253@student.edu,Lucknow,Grade 6,Premium,Active,2023-03-16,2023-08-02,254,3728,65.75,14,150,Advertisement
+254,Ishaan Gupta,ishaan.gupta254@student.edu,Patna,Grade 6,Free,Inactive,2022-06-11,2022-10-19,260,21,33.08,3,150,Social Media
+255,Arjun Chopra,arjun.chopra255@student.edu,Coimbatore,Grade 7,Basic,Active,2023-01-08,2023-07-23,283,3435,45.72,63,150,Advertisement
+256,Uday Nair,uday.nair256@student.edu,Delhi,Grade 6,Free,Inactive,2022-03-21,2023-01-07,114,4225,98.7,102,150,Organic
+257,Divya Joshi,divya.joshi257@student.edu,Pune,Grade 10,Enterprise,Active,2022-11-15,2023-05-01,188,1643,50.41,77,150,Word of Mouth
+258,Neeraj Das,neeraj.das258@student.edu,Jaipur,Grade 12,Basic,Inactive,2023-01-13,2023-11-11,77,52,95.27,6,150,Social Media
+259,Ajay Gupta,ajay.gupta259@student.edu,Coimbatore,Grade 6,Premium,Active,2023-10-14,2024-10-03,192,2519,37.28,135,150,Social Media
+260,Siddharth Chopra,siddharth.chopra260@student.edu,Bhopal,Grade 8,Free,Active,2022-03-03,2022-05-14,118,4257,58.91,95,150,Advertisement
+261,Chetan Bhat,chetan.bhat261@student.edu,Mumbai,Grade 11,Enterprise,Active,2022-04-08,2022-12-22,290,510,60.45,33,150,Social Media
+262,Sneha Nair,sneha.nair262@student.edu,Bhopal,Grade 12,Premium,Dropped,2022-11-19,2023-06-08,231,2227,46.35,51,150,Social Media
+263,Deepa Kumar,deepa.kumar263@student.edu,Jaipur,Grade 9,Premium,Completed,2022-04-19,2022-07-12,61,4390,55.08,53,150,Advertisement
+264,Tanvi Das,tanvi.das264@student.edu,Pune,Grade 7,Premium,Active,2022-09-29,2022-11-29,110,2685,40.38,63,150,School Referral
+265,Ritu Malhotra,ritu.malhotra265@student.edu,Chennai,Grade 8,Basic,Active,2022-02-20,2023-02-01,207,3704,68.92,140,150,Social Media
+266,Deepa Das,deepa.das266@student.edu,Pune,Grade 6,Free,Inactive,2022-04-15,2022-06-25,66,1623,87.66,95,150,Organic
+267,Priya Verma,priya.verma267@student.edu,Bangalore,Grade 11,Enterprise,Inactive,2022-01-23,2022-02-25,47,2716,38.58,118,150,Organic
+268,Ishaan Bhat,ishaan.bhat268@student.edu,Jaipur,Grade 6,Enterprise,Completed,2023-03-20,2023-10-08,88,2899,45.03,47,150,School Referral
+269,Rahul Das,rahul.das269@student.edu,Ahmedabad,Grade 10,Basic,Dropped,2022-06-02,2022-06-19,255,3375,91.79,122,150,Organic
+270,Chetan Nair,chetan.nair270@student.edu,Kolkata,Grade 7,Basic,Active,2023-01-28,2023-04-08,195,2941,63.58,124,150,School Referral
+271,Rohan Mishra,rohan.mishra271@student.edu,Mumbai,Grade 6,Premium,Inactive,2023-02-02,2023-06-20,15,2301,34.1,120,150,Word of Mouth
+272,Vivek Bhat,vivek.bhat272@student.edu,Pune,Grade 7,Basic,Dropped,2022-08-27,2022-11-16,273,458,83.48,56,150,Word of Mouth
+273,Zara Gupta,zara.gupta273@student.edu,Bangalore,Grade 10,Premium,Dropped,2022-06-27,2022-09-25,14,2880,96.33,144,150,Social Media
+274,Kavya Chopra,kavya.chopra274@student.edu,Mumbai,Grade 9,Free,Active,2023-07-10,2023-12-15,28,1905,72.12,5,150,Word of Mouth
+275,Amit Patil,amit.patil275@student.edu,Bangalore,Grade 12,Basic,Dropped,2022-12-06,2023-10-16,90,2650,34.17,37,150,Word of Mouth
+276,Harini Singh,harini.singh276@student.edu,Pune,Grade 8,Enterprise,Active,2023-06-23,2023-12-26,172,2472,52.58,40,150,Advertisement
+277,Shruti Mishra,shruti.mishra277@student.edu,Lucknow,Grade 11,Premium,Inactive,2022-06-28,2023-06-25,89,3099,51.48,75,150,Social Media
+278,Jaya Patil,jaya.patil278@student.edu,Kolkata,Grade 12,Free,Inactive,2023-12-20,2024-10-08,162,1809,74.78,26,150,Advertisement
+279,Harini Mishra,harini.mishra279@student.edu,Delhi,Grade 8,Basic,Active,2022-03-21,2022-07-20,171,3658,30.8,53,150,Social Media
+280,Bhavya Gupta,bhavya.gupta280@student.edu,Bhopal,Grade 6,Free,Completed,2022-09-20,2022-11-14,224,3437,97.84,105,150,Advertisement
+281,Zara Gupta,zara.gupta281@student.edu,Pune,Grade 12,Enterprise,Inactive,2023-07-14,2024-01-22,83,3696,35.16,8,150,School Referral
+282,Aditi Mishra,aditi.mishra282@student.edu,Pune,Grade 8,Basic,Completed,2022-09-25,2022-11-17,82,614,68.29,23,150,School Referral
+283,Amit Patil,amit.patil283@student.edu,Mumbai,Grade 10,Enterprise,Inactive,2023-03-18,2024-02-15,27,829,53.18,48,150,Advertisement
+284,Ajay Nair,ajay.nair284@student.edu,Chennai,Grade 7,Free,Active,2023-11-08,2024-03-31,201,4683,68.48,125,150,Social Media
+285,Ananya Gupta,ananya.gupta285@student.edu,Pune,Grade 8,Enterprise,Inactive,2022-01-04,2022-08-10,49,210,44.49,74,150,Organic
+286,Amit Singh,amit.singh286@student.edu,Jaipur,Grade 9,Premium,Active,2022-11-12,2023-06-03,278,3174,42.94,97,150,School Referral
+287,Jaya Das,jaya.das287@student.edu,Jaipur,Grade 9,Premium,Inactive,2022-02-15,2022-06-29,137,4622,34.31,24,150,Organic
+288,Vivek Pillai,vivek.pillai288@student.edu,Bangalore,Grade 10,Free,Completed,2023-02-28,2023-12-26,267,3429,97.59,121,150,Word of Mouth
+289,Neeraj Chopra,neeraj.chopra289@student.edu,Kolkata,Grade 12,Free,Inactive,2022-11-03,2022-12-13,61,3678,42.1,42,150,Social Media
+290,Kavya Kumar,kavya.kumar290@student.edu,Pune,Grade 11,Enterprise,Inactive,2022-02-13,2022-09-17,75,4874,48.05,17,150,Organic
+291,Zara Pillai,zara.pillai291@student.edu,Delhi,Grade 12,Premium,Completed,2023-02-11,2023-11-20,6,4813,66.58,107,150,Organic
+292,Siddharth Kumar,siddharth.kumar292@student.edu,Ahmedabad,Grade 10,Free,Active,2022-06-01,2023-03-18,288,827,85.0,137,150,School Referral
+293,Siddharth Nair,siddharth.nair293@student.edu,Jaipur,Grade 10,Enterprise,Active,2023-01-28,2023-12-29,88,2256,58.21,102,150,Organic
+294,Ritu Mishra,ritu.mishra294@student.edu,Hyderabad,Grade 11,Enterprise,Dropped,2023-12-09,2024-04-08,190,165,53.65,77,150,School Referral
+295,Rahul Chopra,rahul.chopra295@student.edu,Pune,Grade 12,Basic,Inactive,2023-12-14,2024-11-28,153,3629,84.18,82,150,School Referral
+296,Siddharth Trivedi,siddharth.trivedi296@student.edu,Bangalore,Grade 9,Basic,Completed,2023-10-24,2023-12-08,248,4231,90.7,14,150,Word of Mouth
+297,Ishaan Verma,ishaan.verma297@student.edu,Lucknow,Grade 9,Basic,Active,2022-11-15,2023-11-13,88,1579,91.26,51,150,Organic
+298,Neeraj Sharma,neeraj.sharma298@student.edu,Coimbatore,Grade 8,Basic,Dropped,2023-04-13,2023-05-08,188,3802,65.36,31,150,Organic
+299,Neeraj Gupta,neeraj.gupta299@student.edu,Jaipur,Grade 7,Enterprise,Dropped,2023-05-16,2024-03-15,176,1339,88.64,66,150,Organic
+300,Sneha Patil,sneha.patil300@student.edu,Mumbai,Grade 12,Basic,Inactive,2023-01-31,2023-02-25,115,1693,48.84,104,150,Word of Mouth
+301,Aditi Patil,aditi.patil301@student.edu,Nagpur,Grade 7,Free,Inactive,2023-05-01,2023-07-07,129,4983,86.36,78,150,School Referral
+302,Pooja Iyer,pooja.iyer302@student.edu,Chennai,Grade 7,Enterprise,Dropped,2022-12-24,2023-08-16,266,3253,70.91,1,150,Word of Mouth
+303,Yashvi Pillai,yashvi.pillai303@student.edu,Ahmedabad,Grade 8,Premium,Active,2023-10-25,2024-08-24,246,522,53.54,70,150,School Referral
+304,Rahul Nair,rahul.nair304@student.edu,Coimbatore,Grade 11,Premium,Inactive,2023-11-03,2024-11-01,76,4237,83.58,14,150,Word of Mouth
+305,Ritu Mishra,ritu.mishra305@student.edu,Bhopal,Grade 6,Enterprise,Dropped,2023-11-29,2024-02-08,132,3428,58.32,9,150,Word of Mouth
+306,Kavya Mishra,kavya.mishra306@student.edu,Nagpur,Grade 10,Enterprise,Dropped,2024-01-01,2024-04-23,259,2459,89.18,142,150,Social Media
+307,Sneha Singh,sneha.singh307@student.edu,Bhopal,Grade 8,Basic,Dropped,2023-04-28,2023-07-02,45,1820,54.87,78,150,Advertisement
+308,Varsha Gupta,varsha.gupta308@student.edu,Chennai,Grade 9,Free,Completed,2022-09-24,2023-07-20,27,4780,70.62,18,150,Advertisement
+309,Kavya Malhotra,kavya.malhotra309@student.edu,Kolkata,Grade 10,Premium,Completed,2022-05-03,2023-04-16,27,1235,39.62,51,150,School Referral
+310,Siddharth Bhat,siddharth.bhat310@student.edu,Delhi,Grade 12,Basic,Active,2023-04-14,2023-06-26,249,2724,74.17,45,150,School Referral
+311,Ananya Patil,ananya.patil311@student.edu,Bangalore,Grade 12,Basic,Inactive,2023-04-08,2023-08-26,250,721,39.06,111,150,Advertisement
+312,Ritu Patel,ritu.patel312@student.edu,Hyderabad,Grade 6,Basic,Dropped,2023-05-04,2023-11-16,7,2639,82.98,135,150,Social Media
+313,Aditi Patil,aditi.patil313@student.edu,Bangalore,Grade 11,Premium,Dropped,2023-10-04,2024-02-08,66,841,56.85,150,150,School Referral
+314,Ishaan Verma,ishaan.verma314@student.edu,Chennai,Grade 9,Premium,Completed,2022-02-16,2022-07-18,68,2807,99.73,125,150,School Referral
+315,Kavya Reddy,kavya.reddy315@student.edu,Bangalore,Grade 7,Basic,Inactive,2023-02-18,2023-02-27,11,4830,65.32,31,150,School Referral
+316,Arjun Iyer,arjun.iyer316@student.edu,Patna,Grade 10,Free,Active,2023-10-18,2024-02-25,55,161,33.38,29,150,Advertisement
+317,Kunal Iyer,kunal.iyer317@student.edu,Chennai,Grade 9,Basic,Inactive,2022-05-07,2023-02-11,4,2466,59.46,25,150,Word of Mouth
+318,Rahul Trivedi,rahul.trivedi318@student.edu,Mumbai,Grade 9,Free,Active,2023-09-13,2024-09-05,144,933,84.93,127,150,Social Media
+319,Kavya Nair,kavya.nair319@student.edu,Delhi,Grade 11,Enterprise,Dropped,2023-06-20,2023-10-01,82,322,68.37,53,150,Advertisement
+320,Varsha Rao,varsha.rao320@student.edu,Nagpur,Grade 6,Free,Completed,2022-01-03,2022-01-09,76,737,84.57,19,150,Organic
+321,Priya Rao,priya.rao321@student.edu,Chennai,Grade 9,Free,Active,2023-04-13,2023-09-11,89,323,89.66,92,150,School Referral
+322,Pooja Singh,pooja.singh322@student.edu,Hyderabad,Grade 12,Basic,Inactive,2022-04-08,2022-05-01,168,2928,92.62,68,150,Organic
+323,Yashvi Mishra,yashvi.mishra323@student.edu,Kolkata,Grade 9,Enterprise,Dropped,2022-07-07,2022-09-03,197,3917,85.99,42,150,Organic
+324,Gaurav Sharma,gaurav.sharma324@student.edu,Kolkata,Grade 10,Enterprise,Completed,2022-06-13,2022-08-05,92,3110,84.54,7,150,Social Media
+325,Amit Chopra,amit.chopra325@student.edu,Jaipur,Grade 6,Free,Dropped,2022-04-26,2022-11-22,160,101,79.32,134,150,Word of Mouth
+326,Meera Mishra,meera.mishra326@student.edu,Bhopal,Grade 11,Free,Completed,2023-06-16,2024-03-09,127,3947,54.2,98,150,Social Media
+327,Ananya Patil,ananya.patil327@student.edu,Lucknow,Grade 12,Enterprise,Completed,2023-10-21,2024-01-09,84,613,82.6,82,150,Social Media
+328,Varsha Nair,varsha.nair328@student.edu,Bangalore,Grade 10,Enterprise,Completed,2022-02-21,2022-11-07,120,645,62.14,146,150,Advertisement
+329,Chetan Chopra,chetan.chopra329@student.edu,Pune,Grade 9,Free,Active,2023-04-03,2023-09-11,206,3377,32.51,140,150,Organic
+330,Chetan Trivedi,chetan.trivedi330@student.edu,Chennai,Grade 10,Basic,Completed,2023-09-26,2024-08-17,174,2976,87.77,57,150,Advertisement
+331,Varsha Pillai,varsha.pillai331@student.edu,Jaipur,Grade 11,Premium,Completed,2023-09-27,2024-07-30,58,798,83.15,56,150,Organic
+332,Varsha Gupta,varsha.gupta332@student.edu,Lucknow,Grade 10,Premium,Active,2023-10-11,2024-03-08,23,1344,64.47,104,150,Organic
+333,Priya Trivedi,priya.trivedi333@student.edu,Pune,Grade 12,Enterprise,Inactive,2022-07-20,2022-10-24,234,1561,80.18,27,150,Advertisement
+334,Arjun Bhat,arjun.bhat334@student.edu,Jaipur,Grade 11,Basic,Completed,2022-05-07,2022-12-23,2,4344,81.53,141,150,Advertisement
+335,Amit Malhotra,amit.malhotra335@student.edu,Ahmedabad,Grade 7,Basic,Active,2022-07-01,2023-06-20,198,4919,72.43,82,150,Word of Mouth
+336,Zara Patel,zara.patel336@student.edu,Patna,Grade 7,Premium,Completed,2023-09-16,2024-09-04,175,2409,61.7,34,150,Social Media
+337,Siddharth Trivedi,siddharth.trivedi337@student.edu,Chennai,Grade 12,Premium,Inactive,2023-12-18,2024-09-05,102,1717,73.69,74,150,School Referral
+338,Gaurav Reddy,gaurav.reddy338@student.edu,Bhopal,Grade 11,Premium,Active,2023-05-31,2024-03-03,180,4606,63.63,146,150,Advertisement
+339,Ajay Joshi,ajay.joshi339@student.edu,Lucknow,Grade 6,Free,Completed,2023-03-09,2023-03-15,74,434,76.92,51,150,School Referral
+340,Ishaan Joshi,ishaan.joshi340@student.edu,Mumbai,Grade 12,Free,Dropped,2023-12-01,2024-04-07,104,4433,32.26,115,150,Organic
+341,Meera Pillai,meera.pillai341@student.edu,Lucknow,Grade 12,Premium,Active,2023-02-03,2023-06-04,195,3174,59.16,80,150,Word of Mouth
+342,Ananya Patil,ananya.patil342@student.edu,Ahmedabad,Grade 12,Enterprise,Inactive,2022-09-15,2022-12-27,188,4820,68.26,50,150,Social Media
+343,Sneha Das,sneha.das343@student.edu,Pune,Grade 7,Basic,Active,2022-07-01,2023-06-15,193,332,60.0,142,150,School Referral
+344,Gaurav Reddy,gaurav.reddy344@student.edu,Hyderabad,Grade 8,Enterprise,Inactive,2023-08-22,2023-12-30,20,1259,95.0,13,150,Word of Mouth
+345,Tanvi Chopra,tanvi.chopra345@student.edu,Delhi,Grade 6,Premium,Inactive,2023-08-10,2024-05-17,94,4264,34.77,129,150,Social Media
+346,Siddharth Pillai,siddharth.pillai346@student.edu,Pune,Grade 8,Basic,Inactive,2023-07-04,2024-01-26,169,2712,55.26,55,150,Word of Mouth
+347,Nisha Chopra,nisha.chopra347@student.edu,Hyderabad,Grade 6,Premium,Completed,2023-07-29,2024-06-25,123,1997,97.12,82,150,Advertisement
+348,Farhan Iyer,farhan.iyer348@student.edu,Bhopal,Grade 8,Free,Dropped,2022-09-20,2023-06-23,263,4167,61.19,11,150,School Referral
+349,Kavya Mishra,kavya.mishra349@student.edu,Pune,Grade 7,Free,Active,2023-06-11,2023-07-23,107,1746,90.55,108,150,Organic
+350,Lokesh Pillai,lokesh.pillai350@student.edu,Nagpur,Grade 12,Free,Inactive,2023-12-21,2024-07-30,12,3761,80.18,9,150,Organic
+351,Bhavya Sharma,bhavya.sharma351@student.edu,Lucknow,Grade 6,Basic,Dropped,2022-07-02,2022-11-07,208,3178,61.58,103,150,Advertisement
+352,Uday Patil,uday.patil352@student.edu,Pune,Grade 10,Free,Active,2023-02-03,2024-01-13,299,372,79.06,18,150,School Referral
+353,Rohan Singh,rohan.singh353@student.edu,Chennai,Grade 10,Free,Dropped,2022-10-24,2023-10-10,224,3124,57.66,7,150,Advertisement
+354,Ishaan Pillai,ishaan.pillai354@student.edu,Bhopal,Grade 9,Premium,Inactive,2022-08-14,2022-10-22,152,3056,97.02,2,150,Word of Mouth
+355,Harini Singh,harini.singh355@student.edu,Ahmedabad,Grade 10,Enterprise,Active,2022-02-12,2022-02-14,156,1720,82.38,88,150,Social Media
+356,Siddharth Malhotra,siddharth.malhotra356@student.edu,Mumbai,Grade 7,Premium,Inactive,2022-05-26,2022-08-16,58,1485,76.97,145,150,Organic
+357,Divya Pillai,divya.pillai357@student.edu,Nagpur,Grade 6,Premium,Active,2022-03-16,2022-08-11,101,4756,64.1,84,150,School Referral
+358,Gaurav Rao,gaurav.rao358@student.edu,Ahmedabad,Grade 6,Basic,Dropped,2022-04-13,2022-09-05,248,3691,52.98,78,150,Word of Mouth
+359,Harini Bhat,harini.bhat359@student.edu,Patna,Grade 8,Enterprise,Inactive,2023-08-04,2024-02-06,2,2565,47.23,56,150,Advertisement
+360,Rahul Gupta,rahul.gupta360@student.edu,Bhopal,Grade 8,Enterprise,Completed,2022-05-18,2023-04-30,228,2938,84.23,124,150,Word of Mouth
+361,Deepa Reddy,deepa.reddy361@student.edu,Pune,Grade 12,Premium,Inactive,2023-10-24,2024-08-29,275,1609,48.43,19,150,Organic
+362,Aditi Malhotra,aditi.malhotra362@student.edu,Ranchi,Grade 10,Enterprise,Inactive,2023-10-09,2023-10-24,18,4518,48.24,138,150,Advertisement
+363,Harini Gupta,harini.gupta363@student.edu,Coimbatore,Grade 12,Premium,Inactive,2023-02-06,2023-05-31,237,4105,65.73,101,150,School Referral
+364,Rohan Patil,rohan.patil364@student.edu,Ranchi,Grade 12,Basic,Inactive,2023-11-10,2024-03-11,228,1304,42.54,144,150,Social Media
+365,Amit Gupta,amit.gupta365@student.edu,Patna,Grade 9,Basic,Active,2022-02-11,2022-06-03,135,3026,46.38,52,150,Word of Mouth
+366,Yashvi Iyer,yashvi.iyer366@student.edu,Coimbatore,Grade 6,Free,Dropped,2023-04-26,2023-12-14,52,4271,74.35,70,150,School Referral
+367,Ajay Bhat,ajay.bhat367@student.edu,Nagpur,Grade 9,Premium,Active,2022-06-28,2023-01-06,264,2060,56.34,57,150,Word of Mouth
+368,Ritu Gupta,ritu.gupta368@student.edu,Patna,Grade 9,Free,Inactive,2022-12-20,2023-08-26,225,1356,46.1,131,150,School Referral
+369,Lokesh Kumar,lokesh.kumar369@student.edu,Delhi,Grade 10,Free,Inactive,2022-07-11,2022-09-29,212,2705,80.42,123,150,Advertisement
+370,Amit Mehta,amit.mehta370@student.edu,Nagpur,Grade 12,Enterprise,Active,2023-08-28,2023-11-18,124,353,38.95,41,150,Social Media
+371,Rohan Sharma,rohan.sharma371@student.edu,Hyderabad,Grade 7,Premium,Inactive,2023-08-10,2023-10-24,264,3321,71.96,144,150,Organic
+372,Sneha Verma,sneha.verma372@student.edu,Ahmedabad,Grade 9,Enterprise,Inactive,2022-08-10,2023-03-27,112,3365,72.06,149,150,Social Media
+373,Rohan Nair,rohan.nair373@student.edu,Delhi,Grade 9,Free,Inactive,2022-06-21,2023-06-07,193,3157,39.25,4,150,Social Media
+374,Nisha Malhotra,nisha.malhotra374@student.edu,Ranchi,Grade 7,Free,Inactive,2023-12-02,2024-07-03,243,4913,32.73,136,150,Word of Mouth
+375,Farhan Verma,farhan.verma375@student.edu,Mumbai,Grade 10,Free,Completed,2023-05-09,2024-04-10,267,3446,55.93,11,150,Word of Mouth
+376,Pooja Rao,pooja.rao376@student.edu,Delhi,Grade 10,Free,Completed,2023-05-09,2023-11-20,68,2085,63.4,59,150,Organic
+377,Sneha Trivedi,sneha.trivedi377@student.edu,Chennai,Grade 7,Free,Active,2023-07-11,2024-02-05,295,4280,38.25,1,150,Advertisement
+378,Lokesh Mishra,lokesh.mishra378@student.edu,Pune,Grade 7,Enterprise,Dropped,2023-02-23,2023-08-27,133,4391,59.65,93,150,Word of Mouth
+379,Rahul Iyer,rahul.iyer379@student.edu,Lucknow,Grade 12,Enterprise,Inactive,2022-07-28,2023-02-24,189,4580,68.84,64,150,School Referral
+380,Vivek Iyer,vivek.iyer380@student.edu,Pune,Grade 11,Basic,Completed,2022-05-22,2023-04-24,82,821,45.01,102,150,School Referral
+381,Ananya Reddy,ananya.reddy381@student.edu,Hyderabad,Grade 12,Free,Inactive,2023-02-03,2023-12-25,241,4917,60.48,16,150,School Referral
+382,Meera Gupta,meera.gupta382@student.edu,Hyderabad,Grade 11,Enterprise,Completed,2022-03-23,2023-01-28,266,2346,79.81,14,150,Social Media
+383,Shruti Das,shruti.das383@student.edu,Ranchi,Grade 11,Premium,Inactive,2022-01-11,2022-04-24,17,4911,65.74,59,150,Word of Mouth
+384,Ishaan Sharma,ishaan.sharma384@student.edu,Nagpur,Grade 6,Basic,Active,2023-01-04,2023-05-06,141,3272,54.72,101,150,Advertisement
+385,Kavya Malhotra,kavya.malhotra385@student.edu,Pune,Grade 6,Premium,Dropped,2022-01-16,2023-01-11,177,2265,45.84,49,150,Advertisement
+386,Ritu Bhat,ritu.bhat386@student.edu,Mumbai,Grade 9,Free,Active,2022-01-05,2022-05-18,257,2410,53.8,29,150,Word of Mouth
+387,Priya Pillai,priya.pillai387@student.edu,Bhopal,Grade 9,Enterprise,Completed,2023-08-12,2023-12-18,124,2782,97.29,117,150,Advertisement
+388,Aditi Chopra,aditi.chopra388@student.edu,Pune,Grade 9,Basic,Inactive,2022-04-30,2022-09-09,161,3378,96.88,132,150,Word of Mouth
+389,Aarav Nair,aarav.nair389@student.edu,Pune,Grade 9,Premium,Active,2022-09-12,2023-02-06,283,1462,63.36,90,150,Social Media
+390,Rahul Reddy,rahul.reddy390@student.edu,Jaipur,Grade 11,Basic,Inactive,2023-12-01,2024-03-07,123,2174,44.47,51,150,Social Media
+391,Vivek Kumar,vivek.kumar391@student.edu,Coimbatore,Grade 6,Enterprise,Active,2022-04-20,2022-06-20,277,346,89.36,95,150,Word of Mouth
+392,Uday Chopra,uday.chopra392@student.edu,Jaipur,Grade 7,Premium,Completed,2023-08-12,2023-12-30,113,4724,38.98,134,150,Advertisement
+393,Amit Pillai,amit.pillai393@student.edu,Delhi,Grade 9,Basic,Completed,2022-02-03,2022-10-18,61,4245,62.2,2,150,Organic
+394,Lokesh Iyer,lokesh.iyer394@student.edu,Delhi,Grade 8,Premium,Inactive,2023-08-18,2023-10-08,280,2153,46.6,120,150,Word of Mouth
+395,Varsha Gupta,varsha.gupta395@student.edu,Kolkata,Grade 7,Enterprise,Dropped,2022-07-08,2023-03-20,186,3281,49.57,46,150,Word of Mouth
+396,Gaurav Bhat,gaurav.bhat396@student.edu,Ranchi,Grade 6,Premium,Inactive,2023-12-04,2024-03-30,284,3540,89.94,50,150,Social Media
+397,Harini Chopra,harini.chopra397@student.edu,Kolkata,Grade 9,Basic,Dropped,2022-01-10,2022-04-10,249,2457,47.57,145,150,Organic
+398,Ritu Singh,ritu.singh398@student.edu,Hyderabad,Grade 7,Premium,Completed,2023-12-09,2024-03-01,49,3685,82.12,66,150,School Referral
+399,Yashvi Pillai,yashvi.pillai399@student.edu,Delhi,Grade 6,Enterprise,Active,2023-07-25,2023-12-03,179,4960,43.93,147,150,Word of Mouth
+400,Jaya Joshi,jaya.joshi400@student.edu,Nagpur,Grade 10,Enterprise,Completed,2022-12-30,2023-06-14,40,3121,72.96,118,150,Social Media
+401,Ishaan Mishra,ishaan.mishra401@student.edu,Ahmedabad,Grade 10,Enterprise,Active,2023-03-08,2024-01-25,40,1327,54.05,80,150,School Referral
+402,Sneha Nair,sneha.nair402@student.edu,Kolkata,Grade 8,Enterprise,Dropped,2023-09-12,2024-08-07,300,4267,97.59,105,150,Social Media
+403,Jaya Patil,jaya.patil403@student.edu,Nagpur,Grade 8,Free,Inactive,2022-05-09,2022-09-06,85,3252,37.21,16,150,Advertisement
+404,Ananya Patil,ananya.patil404@student.edu,Patna,Grade 6,Free,Dropped,2023-02-11,2023-11-06,79,690,75.84,99,150,School Referral
+405,Meera Rao,meera.rao405@student.edu,Nagpur,Grade 7,Basic,Inactive,2022-10-18,2023-06-01,14,287,76.45,83,150,Advertisement
+406,Divya Pillai,divya.pillai406@student.edu,Jaipur,Grade 7,Basic,Completed,2022-10-06,2023-07-13,288,3563,66.64,136,150,School Referral
+407,Vivek Chopra,vivek.chopra407@student.edu,Patna,Grade 6,Enterprise,Dropped,2023-07-07,2023-10-31,187,3376,48.19,77,150,Organic
+408,Aarav Malhotra,aarav.malhotra408@student.edu,Chennai,Grade 9,Free,Completed,2022-05-20,2022-11-12,244,2454,30.64,110,150,School Referral
+409,Meera Patil,meera.patil409@student.edu,Bangalore,Grade 9,Enterprise,Completed,2023-07-16,2024-01-23,127,1337,80.05,99,150,Advertisement
+410,Meera Nair,meera.nair410@student.edu,Nagpur,Grade 7,Premium,Dropped,2022-03-23,2022-10-25,272,2202,58.9,17,150,Social Media
+411,Gaurav Joshi,gaurav.joshi411@student.edu,Jaipur,Grade 10,Enterprise,Dropped,2022-04-24,2023-03-16,251,1538,52.45,38,150,Organic
+412,Ajay Patil,ajay.patil412@student.edu,Chennai,Grade 8,Basic,Completed,2022-07-10,2022-08-31,4,1907,36.31,3,150,Advertisement
+413,Lokesh Mishra,lokesh.mishra413@student.edu,Patna,Grade 12,Enterprise,Dropped,2023-03-07,2023-08-13,237,259,53.12,37,150,Organic
+414,Rahul Iyer,rahul.iyer414@student.edu,Jaipur,Grade 7,Basic,Dropped,2022-03-15,2022-12-18,195,103,38.54,63,150,Advertisement
+415,Kunal Rao,kunal.rao415@student.edu,Jaipur,Grade 11,Free,Inactive,2022-02-04,2022-05-16,242,3187,77.7,79,150,School Referral
+416,Ishaan Sharma,ishaan.sharma416@student.edu,Pune,Grade 8,Enterprise,Dropped,2023-07-17,2024-04-08,101,2952,92.13,55,150,Organic
+417,Neeraj Patel,neeraj.patel417@student.edu,Mumbai,Grade 12,Premium,Active,2022-11-29,2022-12-06,202,1991,30.63,10,150,Word of Mouth
+418,Amit Trivedi,amit.trivedi418@student.edu,Patna,Grade 6,Basic,Inactive,2022-06-08,2022-12-15,255,748,78.02,86,150,Organic
+419,Ananya Gupta,ananya.gupta419@student.edu,Bhopal,Grade 10,Free,Inactive,2023-10-23,2024-01-09,249,1906,52.17,142,150,School Referral
+420,Kunal Mehta,kunal.mehta420@student.edu,Kolkata,Grade 8,Basic,Dropped,2022-01-22,2023-01-09,20,3975,79.46,143,150,School Referral
+421,Ajay Chopra,ajay.chopra421@student.edu,Mumbai,Grade 10,Premium,Dropped,2022-07-14,2023-04-30,239,2255,90.74,141,150,Social Media
+422,Bhavya Malhotra,bhavya.malhotra422@student.edu,Chennai,Grade 12,Premium,Dropped,2022-06-08,2023-01-24,232,5,84.31,129,150,Advertisement
+423,Jaya Patil,jaya.patil423@student.edu,Patna,Grade 10,Basic,Dropped,2023-09-27,2024-03-31,32,4415,87.33,48,150,Word of Mouth
+424,Shruti Pillai,shruti.pillai424@student.edu,Chennai,Grade 8,Enterprise,Dropped,2022-06-07,2023-04-16,56,788,66.62,17,150,Organic
+425,Gaurav Reddy,gaurav.reddy425@student.edu,Pune,Grade 9,Basic,Active,2022-02-02,2022-05-16,16,4677,74.92,99,150,Advertisement
+426,Nisha Trivedi,nisha.trivedi426@student.edu,Chennai,Grade 6,Premium,Inactive,2023-12-20,2024-10-17,36,107,95.11,53,150,Advertisement
+427,Chetan Das,chetan.das427@student.edu,Delhi,Grade 10,Enterprise,Dropped,2023-10-17,2023-11-17,29,2177,67.03,18,150,School Referral
+428,Bhavya Mehta,bhavya.mehta428@student.edu,Pune,Grade 11,Basic,Completed,2023-06-16,2023-08-04,97,1582,66.83,63,150,Word of Mouth
+429,Jaya Pillai,jaya.pillai429@student.edu,Bhopal,Grade 6,Premium,Completed,2023-07-26,2024-02-23,218,852,41.68,46,150,Word of Mouth
+430,Ritu Malhotra,ritu.malhotra430@student.edu,Mumbai,Grade 10,Enterprise,Dropped,2022-12-12,2023-11-13,161,4506,99.4,83,150,School Referral
+431,Siddharth Patel,siddharth.patel431@student.edu,Bangalore,Grade 10,Basic,Completed,2022-11-28,2023-10-05,281,2081,55.2,115,150,Advertisement
+432,Ritu Patil,ritu.patil432@student.edu,Ahmedabad,Grade 6,Basic,Dropped,2022-02-05,2022-06-30,3,2460,98.91,54,150,School Referral
+433,Aditi Nair,aditi.nair433@student.edu,Lucknow,Grade 10,Basic,Active,2023-07-21,2024-04-07,19,3771,54.9,35,150,School Referral
+434,Yashvi Bhat,yashvi.bhat434@student.edu,Chennai,Grade 12,Premium,Active,2022-09-13,2023-01-10,292,3275,69.83,55,150,Organic
+435,Uday Chopra,uday.chopra435@student.edu,Ranchi,Grade 11,Free,Dropped,2022-06-27,2023-03-03,19,4720,56.71,14,150,School Referral
+436,Vivek Patel,vivek.patel436@student.edu,Ranchi,Grade 12,Basic,Active,2023-03-03,2023-05-03,195,443,51.33,10,150,School Referral
+437,Ajay Bhat,ajay.bhat437@student.edu,Lucknow,Grade 11,Basic,Inactive,2022-06-03,2022-11-17,25,3218,97.97,147,150,Word of Mouth
+438,Chetan Rao,chetan.rao438@student.edu,Patna,Grade 9,Basic,Inactive,2023-03-19,2023-08-14,172,676,63.31,12,150,Word of Mouth
+439,Ritu Nair,ritu.nair439@student.edu,Lucknow,Grade 9,Basic,Inactive,2022-03-29,2022-10-19,246,4581,43.87,101,150,Word of Mouth
+440,Kavya Pillai,kavya.pillai440@student.edu,Bangalore,Grade 7,Free,Dropped,2023-09-23,2024-06-17,220,2649,77.93,147,150,Organic
+441,Farhan Patel,farhan.patel441@student.edu,Delhi,Grade 7,Premium,Dropped,2023-03-10,2023-09-13,12,2497,41.85,89,150,Word of Mouth
+442,Kunal Trivedi,kunal.trivedi442@student.edu,Hyderabad,Grade 12,Basic,Inactive,2022-05-30,2023-01-10,191,1277,83.04,21,150,Organic
+443,Ananya Rao,ananya.rao443@student.edu,Ranchi,Grade 12,Premium,Active,2023-09-28,2023-12-12,175,911,51.36,120,150,Organic
+444,Varsha Mehta,varsha.mehta444@student.edu,Bangalore,Grade 10,Premium,Completed,2023-07-05,2023-10-21,72,150,56.36,134,150,Organic
+445,Priya Reddy,priya.reddy445@student.edu,Bangalore,Grade 12,Premium,Active,2022-03-03,2022-07-26,238,68,34.66,69,150,School Referral
+446,Deepa Patil,deepa.patil446@student.edu,Kolkata,Grade 7,Enterprise,Active,2022-10-27,2023-09-24,161,3970,90.67,136,150,Organic
+447,Jaya Mehta,jaya.mehta447@student.edu,Lucknow,Grade 11,Free,Active,2023-05-28,2024-01-17,126,4336,51.34,125,150,Advertisement
+448,Ishaan Patil,ishaan.patil448@student.edu,Delhi,Grade 8,Premium,Inactive,2022-12-22,2023-12-07,256,2259,86.83,65,150,Advertisement
+449,Aditi Pillai,aditi.pillai449@student.edu,Mumbai,Grade 8,Enterprise,Inactive,2022-10-14,2023-02-06,44,3131,66.45,58,150,Advertisement
+450,Neeraj Bhat,neeraj.bhat450@student.edu,Chennai,Grade 10,Premium,Completed,2022-06-06,2023-01-10,277,1079,44.47,35,150,Word of Mouth
+451,Ajay Mehta,ajay.mehta451@student.edu,Bhopal,Grade 11,Basic,Completed,2022-05-22,2022-10-27,74,4627,94.2,81,150,Organic
+452,Ajay Singh,ajay.singh452@student.edu,Ranchi,Grade 7,Free,Dropped,2022-07-08,2022-12-17,211,3368,51.23,70,150,Social Media
+453,Kavya Singh,kavya.singh453@student.edu,Hyderabad,Grade 12,Premium,Inactive,2022-05-15,2022-08-17,118,1891,78.12,91,150,Organic
+454,Amit Kumar,amit.kumar454@student.edu,Jaipur,Grade 11,Premium,Inactive,2023-05-30,2024-04-03,198,4025,63.17,41,150,Social Media
+455,Meera Sharma,meera.sharma455@student.edu,Coimbatore,Grade 8,Enterprise,Inactive,2023-02-23,2023-03-02,103,1675,34.63,112,150,Word of Mouth
+456,Shruti Mishra,shruti.mishra456@student.edu,Kolkata,Grade 9,Free,Completed,2023-04-14,2023-08-18,160,3228,72.81,146,150,Word of Mouth
+457,Ajay Malhotra,ajay.malhotra457@student.edu,Patna,Grade 6,Free,Completed,2023-10-19,2024-10-13,233,347,91.44,62,150,Word of Mouth
+458,Ajay Iyer,ajay.iyer458@student.edu,Kolkata,Grade 10,Free,Inactive,2022-02-10,2022-11-22,149,3600,57.86,77,150,School Referral
+459,Divya Reddy,divya.reddy459@student.edu,Ahmedabad,Grade 6,Basic,Completed,2023-03-09,2023-08-06,231,740,80.59,28,150,Social Media
+460,Ajay Kumar,ajay.kumar460@student.edu,Delhi,Grade 9,Free,Inactive,2023-02-07,2023-09-06,232,4835,92.76,51,150,Advertisement
+461,Chetan Nair,chetan.nair461@student.edu,Nagpur,Grade 11,Basic,Active,2022-11-28,2023-11-17,46,935,79.44,92,150,Organic
+462,Nisha Iyer,nisha.iyer462@student.edu,Mumbai,Grade 9,Enterprise,Active,2023-06-08,2024-04-16,87,2745,69.58,38,150,Social Media
+463,Harini Reddy,harini.reddy463@student.edu,Kolkata,Grade 8,Premium,Completed,2023-12-31,2024-01-26,147,1480,38.23,33,150,Social Media
+464,Aarav Trivedi,aarav.trivedi464@student.edu,Jaipur,Grade 9,Enterprise,Active,2022-09-17,2022-09-23,252,1948,45.18,121,150,Advertisement
+465,Siddharth Das,siddharth.das465@student.edu,Ahmedabad,Grade 6,Basic,Dropped,2022-03-23,2023-01-24,285,1700,33.42,37,150,Organic
+466,Vivek Sharma,vivek.sharma466@student.edu,Nagpur,Grade 10,Premium,Dropped,2022-05-29,2022-06-14,44,401,37.62,45,150,Social Media
+467,Sneha Trivedi,sneha.trivedi467@student.edu,Bhopal,Grade 10,Basic,Completed,2023-11-08,2024-10-27,296,2950,95.2,23,150,School Referral
+468,Uday Gupta,uday.gupta468@student.edu,Patna,Grade 9,Free,Dropped,2023-01-24,2023-02-27,241,1102,38.54,70,150,School Referral
+469,Nisha Patel,nisha.patel469@student.edu,Bhopal,Grade 7,Free,Active,2023-06-22,2023-10-07,292,4333,99.1,123,150,Word of Mouth
+470,Sneha Patel,sneha.patel470@student.edu,Chennai,Grade 10,Premium,Inactive,2023-09-16,2024-02-25,288,4066,66.38,127,150,Advertisement
+471,Jaya Trivedi,jaya.trivedi471@student.edu,Chennai,Grade 7,Free,Active,2022-08-27,2023-08-24,12,3808,73.78,30,150,Social Media
+472,Siddharth Patel,siddharth.patel472@student.edu,Delhi,Grade 10,Basic,Active,2022-02-16,2022-08-05,103,2307,47.81,17,150,School Referral
+473,Tanvi Malhotra,tanvi.malhotra473@student.edu,Patna,Grade 6,Free,Dropped,2023-07-18,2023-12-30,174,3244,80.71,7,150,Social Media
+474,Kavya Mishra,kavya.mishra474@student.edu,Jaipur,Grade 9,Free,Inactive,2022-12-13,2023-11-22,246,1272,73.9,137,150,School Referral
+475,Divya Patel,divya.patel475@student.edu,Chennai,Grade 10,Premium,Active,2022-02-27,2022-11-20,106,4730,77.98,90,150,Organic
+476,Harini Nair,harini.nair476@student.edu,Kolkata,Grade 11,Basic,Completed,2022-02-01,2022-07-24,95,4875,38.18,78,150,School Referral
+477,Arjun Nair,arjun.nair477@student.edu,Jaipur,Grade 7,Premium,Completed,2023-02-28,2023-04-13,154,1770,66.76,44,150,Organic
+478,Yashvi Sharma,yashvi.sharma478@student.edu,Jaipur,Grade 10,Free,Completed,2022-07-26,2022-09-11,256,1262,43.31,123,150,Word of Mouth
+479,Tanvi Mishra,tanvi.mishra479@student.edu,Ranchi,Grade 10,Basic,Inactive,2022-05-27,2022-07-16,18,3763,57.13,133,150,Organic
+480,Aarav Joshi,aarav.joshi480@student.edu,Ranchi,Grade 10,Free,Dropped,2022-02-15,2023-02-01,239,377,37.22,79,150,Organic
+481,Tanvi Mehta,tanvi.mehta481@student.edu,Bangalore,Grade 8,Premium,Dropped,2022-11-25,2023-03-07,225,963,49.09,40,150,School Referral
+482,Farhan Patil,farhan.patil482@student.edu,Lucknow,Grade 6,Basic,Dropped,2023-09-30,2024-07-12,281,2609,48.97,72,150,Word of Mouth
+483,Neeraj Reddy,neeraj.reddy483@student.edu,Ahmedabad,Grade 8,Enterprise,Active,2022-03-14,2022-08-20,66,237,62.95,12,150,Organic
+484,Zara Sharma,zara.sharma484@student.edu,Kolkata,Grade 7,Enterprise,Dropped,2022-03-30,2022-11-03,159,2722,87.22,136,150,Organic
+485,Divya Bhat,divya.bhat485@student.edu,Ranchi,Grade 12,Enterprise,Active,2022-05-15,2022-07-01,233,2542,77.91,119,150,Advertisement
+486,Meera Rao,meera.rao486@student.edu,Chennai,Grade 8,Enterprise,Inactive,2022-05-28,2023-04-08,169,2660,61.73,7,150,Organic
+487,Amit Singh,amit.singh487@student.edu,Jaipur,Grade 12,Basic,Dropped,2022-12-26,2023-08-28,178,4951,70.23,130,150,Organic
+488,Ritu Singh,ritu.singh488@student.edu,Nagpur,Grade 6,Premium,Completed,2022-11-30,2023-09-10,205,4837,58.94,62,150,Word of Mouth
+489,Ishaan Chopra,ishaan.chopra489@student.edu,Delhi,Grade 7,Enterprise,Completed,2023-01-29,2023-03-03,290,2803,68.12,60,150,Social Media
+490,Bhavya Bhat,bhavya.bhat490@student.edu,Ahmedabad,Grade 10,Enterprise,Dropped,2023-05-14,2023-07-11,284,799,87.54,45,150,School Referral
+491,Ritu Verma,ritu.verma491@student.edu,Nagpur,Grade 12,Enterprise,Dropped,2023-09-05,2023-10-30,253,503,36.34,35,150,Word of Mouth
+492,Aarav Kumar,aarav.kumar492@student.edu,Jaipur,Grade 10,Premium,Completed,2023-11-08,2024-01-23,295,3663,43.7,81,150,School Referral
+493,Tanvi Patel,tanvi.patel493@student.edu,Ahmedabad,Grade 6,Enterprise,Inactive,2022-12-19,2023-02-02,150,511,55.85,140,150,Organic
+494,Aarav Pillai,aarav.pillai494@student.edu,Ranchi,Grade 8,Free,Inactive,2023-01-03,2023-02-28,221,4834,57.6,81,150,Advertisement
+495,Ritu Iyer,ritu.iyer495@student.edu,Bangalore,Grade 11,Basic,Completed,2023-03-22,2023-12-26,71,1541,68.88,92,150,Advertisement
+496,Harini Joshi,harini.joshi496@student.edu,Mumbai,Grade 6,Free,Active,2023-11-18,2024-01-21,73,3987,76.05,34,150,Organic
+497,Gaurav Patel,gaurav.patel497@student.edu,Ahmedabad,Grade 9,Basic,Completed,2023-04-12,2024-04-02,260,3474,68.64,115,150,Advertisement
+498,Vivek Rao,vivek.rao498@student.edu,Ahmedabad,Grade 6,Enterprise,Inactive,2022-07-10,2023-02-12,256,2205,58.76,139,150,Word of Mouth
+499,Yashvi Sharma,yashvi.sharma499@student.edu,Jaipur,Grade 11,Premium,Active,2022-02-08,2022-11-25,297,3944,97.32,20,150,Social Media
+500,Nisha Nair,nisha.nair500@student.edu,Pune,Grade 10,Free,Inactive,2023-04-22,2024-01-11,241,639,77.89,138,150,Word of Mouth
